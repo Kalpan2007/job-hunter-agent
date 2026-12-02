@@ -290,5 +290,110 @@
     "url": "https://jobcode.in/software-engineer-at-playpower-labs-remote-india-freshers-can-apply/",
     "surfaced_on": "2026-11-15",
     "rejected": "pay not stated, cannot confirm floor; remote India fresher, revisit"
+  },
+  {
+    "company": "InternDoor",
+    "role": "Software Engineering Intern",
+    "url": "https://interndoor.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-02",
+    "rejected": "close match - Rs30,000/mo, remote India, 2028 eligible; posted 24 Nov (8 days, just outside 7-day window); score 7/10; apply by 8 Dec"
+  },
+  {
+    "company": "Myndly AI",
+    "role": "Full Stack Developer Internship",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-myndly-ai-1830747",
+    "surfaced_on": "2026-12-02",
+    "rejected": "close match - Rs30-35k/mo, remote India, current students; stack unspecified, 6-day week; score ~5/10; apply by 11 Dec"
+  },
+  {
+    "company": "ISOCODELABS",
+    "role": "Software Engineering Intern",
+    "url": "https://careers.isocodelabs.com/roles/software-engineering-intern",
+    "surfaced_on": "2026-12-02",
+    "rejected": "close match - Rs50,000/mo fixed, Next.js/TS/Node/AWS; posting date, eligibility and India not stated on page"
+  },
+  {
+    "company": "Broadcastwell",
+    "role": "Software Engineering Intern, TypeScript",
+    "url": "https://broadcastwell.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-02",
+    "rejected": "Rs30,000/mo remote India 20h/wk; reposted ~1 month ago (stale); closes 31 Dec"
+  },
+  {
+    "company": "Vortizo AI",
+    "role": "Full Stack Developer Internship",
+    "url": "https://hopincareers.com/jobs/full-stack-developer-internship-vortizo-ai-61762",
+    "surfaced_on": "2026-12-02",
+    "rejected": "Rs35-40k/mo remote; posted ~23 Nov (stale), apply by 5 Dec"
+  },
+  {
+    "company": "TISH Labs",
+    "role": "various intern roles (MERN/Backend/Next.js)",
+    "url": "https://www.insiderone.in/companies/tish-labs",
+    "surfaced_on": "2026-12-02",
+    "rejected": "LEGIT DOUBT - 1-employee company posting 178 identical Rs40-60k intern roles on insiderOne"
+  },
+  {
+    "company": "HyperQuark Intelligence Labs",
+    "role": "various intern roles",
+    "url": "https://www.insiderone.in/companies/hyperquark-intelligence-labs",
+    "surfaced_on": "2026-12-02",
+    "rejected": "LEGIT DOUBT - 12-employee lab posting 185 templated roles on insiderOne"
+  },
+  {
+    "company": "Priberry",
+    "role": "JavaScript Developer Intern / SDE Intern Full Stack",
+    "url": "https://www.insiderone.in/jobs/javascript-developer-intern-at-priberry-remote-a59ff200-944a-4fa1-8865-9abec356ecbb",
+    "surfaced_on": "2026-12-02",
+    "rejected": "AI-training-data work (writing tasks for models) / city-restricted"
+  },
+  {
+    "company": "Elip AI",
+    "role": "Software Engineer Intern (6 months, PPO)",
+    "url": "https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity",
+    "surfaced_on": "2026-12-02",
+    "rejected": "Rs75k/mo but LLM/ML-focused and on-site Gurugram preferred"
+  },
+  {
+    "company": "Interview Kickstart",
+    "role": "Intern - Software Development Engineer (Backend)",
+    "url": "https://jobs.ashbyhq.com/interview-kickstart/bf2a4802-4180-440b-b5bf-5f8058e69846",
+    "surfaced_on": "2026-12-02",
+    "rejected": "no pay stated; Python/Django"
+  },
+  {
+    "company": "Mindbun",
+    "role": "Engineering Intern",
+    "url": "https://asuraa.in/jobs/6aba79978b5acad33a20c08f",
+    "surfaced_on": "2026-12-02",
+    "rejected": "Rs50k/mo remote India, Next.js/TS - posted ~2 months ago (stale); revisit if reposted"
+  },
+  {
+    "company": "Catalys",
+    "role": "Full Stack Developer - Remote",
+    "url": "https://jobsfrontrunner.com/jobs/catalys-full-stack-developer-remote-job-in-india-18g2k",
+    "surfaced_on": "2026-12-02",
+    "rejected": "Rs25-35k/mo - range starts below floor"
+  },
+  {
+    "company": "Syd Life AI",
+    "role": "Junior Software Engineer",
+    "url": "https://careers.syd.life/careers/junior-software-engineer",
+    "surfaced_on": "2026-12-02",
+    "rejected": "must be within 3h of UK time; equity consulting"
+  },
+  {
+    "company": "Halyard & Keel",
+    "role": "Junior Frontend Developer",
+    "url": "https://jobs.dou.ua/companies/halyard-and-keel/vacancies/380563/",
+    "surfaced_on": "2026-12-02",
+    "rejected": "$400-800 students ok, but Ukrainian board, India not stated"
+  },
+  {
+    "company": "TheInterviews",
+    "role": "Software Engineering Intern Full-Stack (India)",
+    "url": "https://www.theinterviews.ai/careers/software-engineering-intern-fullstack-india",
+    "surfaced_on": "2026-12-02",
+    "rejected": "stipend not published"
   }
 ]
