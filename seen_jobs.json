@@ -290,5 +290,75 @@
     "url": "https://jobcode.in/software-engineer-at-playpower-labs-remote-india-freshers-can-apply/",
     "surfaced_on": "2026-11-15",
     "rejected": "pay not stated, cannot confirm floor; remote India fresher, revisit"
+  },
+  {
+    "company": "Myndly AI",
+    "role": "Full Stack Developer Intern",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-myndly-ai-1830747",
+    "surfaced_on": "2026-12-04",
+    "rejected": "close match: passes checks but scores 5/10 (pay ₹30-35k, vague stack, posted ~7d)"
+  },
+  {
+    "company": "QuickHyre",
+    "role": "Front End Development Intern (part-time)",
+    "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-quickhyre1795584266",
+    "surfaced_on": "2026-12-04",
+    "rejected": "close match: ₹40-90k but stack is jQuery/Bubble.io/AngularJS, posted 7-8d; score ~5"
+  },
+  {
+    "company": "InternDoor",
+    "role": "Software Engineering Intern",
+    "url": "https://interndoor.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-04",
+    "rejected": "close match: ₹30k, 2028 eligible, closes 8 Dec; no posting date on page; score ~6"
+  },
+  {
+    "company": "ISOCODELABS",
+    "role": "Software Engineering Intern",
+    "url": "https://careers.isocodelabs.com/roles/software-engineering-intern",
+    "surfaced_on": "2026-12-04",
+    "rejected": "close match: ₹50k, Next.js/TS/Node/AWS; no posting date, no India/student eligibility stated, placeholder phone on form"
+  },
+  {
+    "company": "Web Bytes",
+    "role": "Frontend Development Intern",
+    "url": "https://web-bytes.in/careers",
+    "surfaced_on": "2026-12-04",
+    "rejected": "close match: ₹50k remote India; no posting date, company legitimacy unverified"
+  },
+  {
+    "company": "Priberry",
+    "role": "Full Stack Developer Intern",
+    "url": "https://www.insiderone.in/jobs/full-stack-developer-intern-at-priberry-remote-ab50bb6d-7ba1-429b-baed-01eb7b7b9746",
+    "surfaced_on": "2026-12-04",
+    "rejected": "close match: ₹35-50k remote India TS/Node/React; posted ~9 Nov (stale), apply by 31 Jan"
+  },
+  {
+    "company": "Halyard & Keel",
+    "role": "Junior Frontend Developer",
+    "url": "https://jobs.dou.ua/companies/halyard-and-keel/vacancies/380563/",
+    "surfaced_on": "2026-12-04",
+    "rejected": "Ukraine board, India not stated"
+  },
+  {
+    "company": "Wavelength (Assembly)",
+    "role": "Founding Software Engineer (Remote)",
+    "url": "https://www.ycombinator.com/companies/wavelength/jobs/6goKR1I-founding-software-engineer-remote",
+    "surfaced_on": "2026-12-04",
+    "rejected": "senior role, distributed-systems experience required"
+  },
+  {
+    "company": "Broadcastwell",
+    "role": "Software Engineering Intern, TypeScript",
+    "url": "https://broadcastwell.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-04",
+    "rejected": "₹30k India remote but posted Oct (stale)"
+  },
+  {
+    "company": "Vortizo AI",
+    "role": "Full Stack Developer Internship",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-vortizo-ai-1822585",
+    "surfaced_on": "2026-12-04",
+    "rejected": "posted 21 Nov, closing 4-5 Dec"
   }
 ]
