@@ -290,5 +290,138 @@
     "url": "https://jobcode.in/software-engineer-at-playpower-labs-remote-india-freshers-can-apply/",
     "surfaced_on": "2026-11-15",
     "rejected": "pay not stated, cannot confirm floor; remote India fresher, revisit"
+  },
+  {
+    "company": "TISH Labs",
+    "role": "Full Stack Web Developer Intern",
+    "url": "https://www.insiderone.in/jobs/full-stack-web-developer-intern-at-tish-labs-remote-b599175a-55f0-4d29-ac1f-57ed86a208cc",
+    "surfaced_on": "2026-12-05",
+    "rejected": "close match - INR 40-60k, remote India, posted 2026-12-04, but held back: employer is a 2-month-old insiderOne-founder side project listing 188 identical-pay intern roles"
+  },
+  {
+    "company": "TISH Labs",
+    "role": "Next.js Developer Intern",
+    "url": "https://www.insiderone.in/jobs/next-js-developer-intern-at-tish-labs-remote-45a18225-e4a8-4005-8fde-c704bde699b6",
+    "surfaced_on": "2026-12-05",
+    "rejected": "close match - same legitimacy concern; posted 2026-11-30"
+  },
+  {
+    "company": "TISH Labs",
+    "role": "Admin Dashboard / MERN / Backend / Frontend / Partner Portal Intern",
+    "url": "https://www.insiderone.in/companies/tish-labs",
+    "surfaced_on": "2026-12-05",
+    "rejected": "posted 2026-11-24/25 - stale; same legitimacy concern"
+  },
+  {
+    "company": "insiderOne AI",
+    "role": "Full Stack Engineering Intern (and city-bound Full Stack/Node.js/TypeScript intern variants)",
+    "url": "https://www.insiderone.in/jobs/full-stack-engineering-intern-at-insiderone-ai-remote-1451203e-527a-431d-a18e-98a77a2d4d89",
+    "surfaced_on": "2026-12-05",
+    "rejected": "posted 2026-11-16 - stale; city variants require living near Noida/Hyderabad/etc."
+  },
+  {
+    "company": "Myndly AI",
+    "role": "Full Stack Developer Internship",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-myndly-ai-1830747",
+    "surfaced_on": "2026-12-05",
+    "rejected": "close match - INR 30-35k, remote, current students; posted ~2026-11-27 (8 days) - stale by 1 day; apply by 11 Dec"
+  },
+  {
+    "company": "ISOCODELABS",
+    "role": "Software Engineering Intern",
+    "url": "https://careers.isocodelabs.com/roles/software-engineering-intern",
+    "surfaced_on": "2026-12-05",
+    "rejected": "close match - INR 50k fixed, TS/Next/Node/AWS; no posting date, no country/eligibility stated"
+  },
+  {
+    "company": "InternDoor",
+    "role": "Software Engineering Intern",
+    "url": "https://interndoor.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-05",
+    "rejected": "close match - INR 30k, remote India, 2028 grads eligible; no posting date shown"
+  },
+  {
+    "company": "Web Bytes",
+    "role": "Frontend Development Intern",
+    "url": "https://web-bytes.in/careers",
+    "surfaced_on": "2026-12-05",
+    "rejected": "close match - INR 50k, remote India; no posting date, no detail page"
+  },
+  {
+    "company": "Halyard & Keel",
+    "role": "Junior Frontend Developer",
+    "url": "https://jobs.dou.ua/companies/halyard-and-keel/vacancies/380563/",
+    "surfaced_on": "2026-12-05",
+    "rejected": "$400-800 remote, students OK, posted 2026-12-01; India eligibility not stated (Ukraine board)"
+  },
+  {
+    "company": "Vortizo AI",
+    "role": "Full Stack Developer Internship",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-vortizo-ai-1822585",
+    "surfaced_on": "2026-12-05",
+    "rejected": "INR 35-40k but posted ~2026-11-21, deadline 2026-12-05 - stale"
+  },
+  {
+    "company": "Elip AI (YC)",
+    "role": "Software Engineer Intern",
+    "url": "https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity",
+    "surfaced_on": "2026-12-05",
+    "rejected": "INR 75k but on-site Gurugram preferred, remote only special case; LLM-heavy"
+  },
+  {
+    "company": "Certa",
+    "role": "Frontend Engineer - Internship",
+    "url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application",
+    "surfaced_on": "2026-12-05",
+    "rejected": "pay not stated ('competitive')"
+  },
+  {
+    "company": "Bidovate",
+    "role": "Full Stack Engineering Intern",
+    "url": "https://wellfound.com/jobs/5158628-full-stack-engineering-intern",
+    "surfaced_on": "2026-12-05",
+    "rejected": "pay not stated ('competitive stipend'); remote India, posted 2026-12-02"
+  },
+  {
+    "company": "TheInterviews",
+    "role": "Software Engineering Intern (India)",
+    "url": "https://www.theinterviews.ai/careers/software-engineering-intern-fullstack-india",
+    "surfaced_on": "2026-12-05",
+    "rejected": "pay not published for India roles"
+  },
+  {
+    "company": "BreadButter",
+    "role": "Full-Stack Junior / Intern",
+    "url": "https://bread-butter.notion.site/jd-full-stack-junior",
+    "surfaced_on": "2026-12-05",
+    "rejected": "INR 30-50k intern, remote India, but final-year/recent grads only"
+  },
+  {
+    "company": "Concord AI",
+    "role": "Entry-Level Full Stack Developer",
+    "url": "https://jobs.biff.codes/jobs/entry-level-full-stack-developer-remote-ef3b0423",
+    "surfaced_on": "2026-12-05",
+    "rejected": "posted 2026-11-06 - stale; email apply"
+  },
+  {
+    "company": "Seedoly",
+    "role": "Software Engineer Intern",
+    "url": "https://meracareer.io/share/job/ef964d20-4a74-5be6-8090-210d2eb0095b",
+    "surfaced_on": "2026-12-05",
+    "rejected": "INR 32-40k but ~27 days old, LinkedIn-only apply"
+  },
+  {
+    "company": "Broadcastwell",
+    "role": "Software Engineering Intern, TypeScript",
+    "url": "https://broadcastwell.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-05",
+    "rejected": "INR 30k/20h-week; posted Oct, stale"
+  },
+  {
+    "company": "Codeatrix / OpalCode / Panthera / X1 Race / CodeVector / Udyaibase / Incubyte / SuperKalam / Heizen / Flock Energy",
+    "role": "various Full Stack interns",
+    "url": "https://internshala.com",
+    "surfaced_on": "2026-12-05",
+    "rejected": "stipend below INR 30k floor"
   }
 ]
