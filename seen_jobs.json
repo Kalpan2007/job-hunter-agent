@@ -290,5 +290,115 @@
     "url": "https://jobcode.in/software-engineer-at-playpower-labs-remote-india-freshers-can-apply/",
     "surfaced_on": "2026-11-15",
     "rejected": "pay not stated, cannot confirm floor; remote India fresher, revisit"
+  },
+  {
+    "company": "TISH Labs",
+    "role": "Ledger Backend Intern",
+    "url": "https://www.insiderone.in/jobs/ledger-backend-intern-at-tish-labs-remote-aa4eef6a-f7b3-4da9-8b92-d0bd40b99cbb",
+    "pay": "INR 40,000-60,000/month",
+    "surfaced_on": "2026-12-06",
+    "score": 7,
+    "note": "close match - passed all checks, scored 7/10 (Node/Postgres only, posted ~Nov 30)"
+  },
+  {
+    "company": "InternDoor",
+    "role": "Software Engineering Intern",
+    "url": "https://interndoor.com/careers/software-engineering-intern",
+    "pay": "INR 30,000/month",
+    "surfaced_on": "2026-12-06",
+    "note": "close match - 2028 eligible, remote India, but posted Nov 24 (stale); apply by Dec 8"
+  },
+  {
+    "company": "Vortizo AI",
+    "role": "Full Stack Developer Internship",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-vortizo-ai-1822585",
+    "pay": "INR 35,000-40,000/month",
+    "surfaced_on": "2026-12-06",
+    "note": "close match - WFH, students eligible, posting date not confirmable"
+  },
+  {
+    "company": "Halyard & Keel",
+    "role": "Junior Frontend Developer",
+    "url": "https://jobs.dou.ua/companies/halyard-and-keel/vacancies/380563/",
+    "pay": "$400-800/month",
+    "surfaced_on": "2026-12-06",
+    "note": "close match - students OK, posted Dec 1, India eligibility not stated (Ukrainian board)"
+  },
+  {
+    "company": "BuildUForward",
+    "role": "Software Development Engineer Intern",
+    "url": "https://freehire.me/jobs/software-development-internship-builduforward-p7c6krb2",
+    "surfaced_on": "2026-12-06",
+    "rejected": "2026/2027 batch only; INR 30k remote"
+  },
+  {
+    "company": "insiderOne AI",
+    "role": "Full Stack Developer Intern / TypeScript Developer Intern",
+    "url": "https://www.insiderone.in/jobs/full-stack-developer-intern-at-insiderone-ai-remote-cc3e07d7-953d-4456-a386-e6c0157e1597",
+    "surfaced_on": "2026-12-06",
+    "rejected": "posted 3+ weeks ago (stale)"
+  },
+  {
+    "company": "TISH Labs",
+    "role": "Rewards Dashboard Frontend Intern",
+    "url": "https://www.insiderone.in/jobs/rewards-dashboard-frontend-intern-at-tish-labs-remote-a34882a1-3ea1-495b-ab49-bc4d78e93a6c",
+    "surfaced_on": "2026-12-06",
+    "rejected": "posted Nov 24 (stale)"
+  },
+  {
+    "company": "Broadcastwell",
+    "role": "Software Engineering Intern, TypeScript",
+    "url": "https://broadcastwell.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-06",
+    "rejected": "INR 30k for 20h/wk; posted ~2 months ago"
+  },
+  {
+    "company": "Bidovate",
+    "role": "Full Stack Engineering Intern",
+    "url": "https://wellfound.com/jobs/5158628-full-stack-engineering-intern",
+    "surfaced_on": "2026-12-06",
+    "rejected": "'competitive stipend' - pay not stated"
+  },
+  {
+    "company": "Certa",
+    "role": "Frontend Engineer - Internship",
+    "url": "https://jobs.ashbyhq.com/Certa/9f7caf0b-46ff-49ab-ae78-62deadec106e",
+    "surfaced_on": "2026-12-06",
+    "rejected": "pay not stated"
+  },
+  {
+    "company": "Canonical",
+    "role": "Web Engineer - JS, TS, Flutter",
+    "url": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+    "surfaced_on": "2026-12-06",
+    "rejected": "pay only stated for US-based candidates; degree or 'compelling narrative'"
+  },
+  {
+    "company": "MNR Technologies",
+    "role": "Fullstack + AI Intern",
+    "url": "https://builtin.com/job/fullstack-ai-intern/12907387",
+    "surfaced_on": "2026-12-06",
+    "rejected": "no pay stated; requires AI/ML/GenAI"
+  },
+  {
+    "company": "Elip AI",
+    "role": "Software Engineer Intern",
+    "url": "https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity",
+    "surfaced_on": "2026-12-06",
+    "rejected": "onsite Gurugram preferred; LLM/ML role"
+  },
+  {
+    "company": "Concord AI",
+    "role": "Entry-Level Full Stack Developer",
+    "url": "https://jobs.biff.codes/jobs/entry-level-full-stack-developer-remote-ef3b0423",
+    "surfaced_on": "2026-12-06",
+    "rejected": "0-2 yrs; posted Nov 6, expires Dec 6; gmail contact"
+  },
+  {
+    "company": "QuickHyre",
+    "role": "Front End Development Intern (part time)",
+    "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-quickhyre1795584266",
+    "surfaced_on": "2026-12-06",
+    "rejected": "posted ~Nov 25 (stale); Bubble.io/jQuery stack"
   }
 ]
