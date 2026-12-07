@@ -290,5 +290,83 @@
     "url": "https://jobcode.in/software-engineer-at-playpower-labs-remote-india-freshers-can-apply/",
     "surfaced_on": "2026-11-15",
     "rejected": "pay not stated, cannot confirm floor; remote India fresher, revisit"
+  },
+  {
+    "company": "Get AI Perks",
+    "role": "Engineering Intern",
+    "url": "https://www.getaiperks.com/en/jobs/engineering-intern",
+    "pay": "$23-30/hour",
+    "surfaced_on": "2026-12-07",
+    "score": 8
+  },
+  {
+    "company": "TISH Labs",
+    "role": "Software Developer Intern / Full Stack Web Developer Intern / Next.js Intern (insiderOne)",
+    "url": "https://www.insiderone.in/jobs/software-developer-intern-at-tish-labs-remote-73b68867-c3a9-4453-bb53-fa6a7a823281",
+    "surfaced_on": "2026-12-07",
+    "rejected": "legitimacy doubtful - 1-employee company with 193 paid intern roles, recruits only via insiderOne (same owner)"
+  },
+  {
+    "company": "InternDoor",
+    "role": "Software Engineering Intern",
+    "url": "https://interndoor.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-07",
+    "rejected": "posted 24 Nov (stale); INR 30k/mo, 2028 batch OK - close miss"
+  },
+  {
+    "company": "Myndly AI",
+    "role": "Full Stack Developer Internship",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-myndly-ai-1830747",
+    "surfaced_on": "2026-12-07",
+    "rejected": "posted 27 Nov per mirrors; INR 30-35k - close miss"
+  },
+  {
+    "company": "Mindbun",
+    "role": "Engineering Intern",
+    "url": "https://mindbun.notion.site/engineering-intern-at-mindbun-jd",
+    "surfaced_on": "2026-12-07",
+    "rejected": "no posted date; INR 50k/mo India remote - close miss"
+  },
+  {
+    "company": "Broadcastwell",
+    "role": "Software Engineering Intern, TypeScript",
+    "url": "https://broadcastwell.com/careers/software-engineering-intern",
+    "surfaced_on": "2026-12-07",
+    "rejected": "reposted 2 months ago; INR 30k/mo - close miss"
+  },
+  {
+    "company": "getInterviewed",
+    "role": "Software Engineer, Entry-level (Remote, India)",
+    "url": "https://getinterviewed.dev/careers/software-engineer-entry-level-india",
+    "surfaced_on": "2026-12-07",
+    "rejected": "no date on page; up to 2 yrs exp - close miss"
+  },
+  {
+    "company": "BuildUForward",
+    "role": "SDE Intern",
+    "url": "https://unstop.com/internships/software-development-internship-builduforward-1844799",
+    "surfaced_on": "2026-12-07",
+    "rejected": "2026/2027 batch only + prior internship required"
+  },
+  {
+    "company": "Halyard & Keel",
+    "role": "Junior Frontend Developer",
+    "url": "https://jobs.dou.ua/companies/halyard-and-keel/vacancies/380563/",
+    "surfaced_on": "2026-12-07",
+    "rejected": "India eligibility not stated"
+  },
+  {
+    "company": "Voke",
+    "role": "Junior Backend Developer",
+    "url": "https://internshala.com/job/detail/fresher-remote-junior-backend-developer-job-at-voke-ai-powered-mock-interview-platform1796025634",
+    "surfaced_on": "2026-12-07",
+    "rejected": "fixed pay only 1-1.5 LPA"
+  },
+  {
+    "company": "Echotalk",
+    "role": "Full Stack Developer",
+    "url": "https://internshala.com/job/detail/remote-full-stack-developer-job-at-echotalk1795587257",
+    "surfaced_on": "2026-12-07",
+    "rejected": "posted 25 Nov; min 1 yr exp"
   }
 ]
